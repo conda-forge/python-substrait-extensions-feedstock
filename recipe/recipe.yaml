@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.109.0"
+  version: "0.109.1"
 
 package:
   name: python-substrait-extensions
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/substrait-extensions/substrait_extensions-${{ version }}.tar.gz
-  sha256: 4d9778fcfe4af7b5480e7122f022a04d90b6e29c0f641ea329e235d7ae60367d
+  sha256: 57f2c117aaab5b9584c62c449cc269b75870a51a9d4f1b903fd3ace1da3b4919
 
 build:
   number: 0
